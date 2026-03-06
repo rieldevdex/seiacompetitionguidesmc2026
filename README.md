@@ -1,0 +1,1 @@
+# seiacompetitionguidesmc2026
