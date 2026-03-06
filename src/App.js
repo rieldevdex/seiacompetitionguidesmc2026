@@ -762,7 +762,6 @@ function ScoringTab() {
     { n: 10, label: "Overall Impression & Q&A", pts: "0–8", tips: ["First & last impression matter most", "Prepare for follow-up questions on ratios and budgets", "Stay calm, use frameworks to buy thinking time"] },
   ];
 
-  const total = 100;
   return (
     <div>
       <div style={styles.h2}>🏆 Scoring — All 10 Instruments</div>
