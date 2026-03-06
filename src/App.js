@@ -261,6 +261,11 @@ function OverviewTab() {
             ["2", "Cost = Opportunity Cost"],
             ["3", "Rational people think at the margin"],
             ["4", "People respond to incentives"],
+            ["5", "Trades can make everyone better off"],
+            ["6", "Markets are usually a good way to organise economic activity"],
+            ["7", "Governments can sometimes improve market outcomes"],
+            ["8", "A country's standard of living depends on its ability to produce goods and services"],
+            ["9", "Prices rise when the government prints too much money"],
             ["10", "Short-run: Inflation ↔ Unemployment trade-off"],
           ].map(([n, t]) => (
             <div key={n} style={{ ...styles.scoreRow, borderColor: "#1e2a3a" }}>
