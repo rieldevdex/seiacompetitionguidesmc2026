@@ -823,9 +823,9 @@ export default function App() {
       <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
       <div style={styles.header}>
         <div style={styles.headerGlow} />
-        <div style={styles.badge}>Vietnam-SEIA • Nationals 2026 • SMC Private Module • CONFIDENTIAL</div>
+        <div style={styles.badge}>Vietnam-SEIA • SMC Private Module • CONFIDENTIAL</div>
         <div style={styles.title}>
-          Competition<br />
+          SEIA SMC<br />
           <span style={{ background: `linear-gradient(90deg, ${palette.accent1}, ${palette.accent2})`, WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>Study Guide</span>
         </div>
         <div style={styles.subtitle}>Hospitality · Finance · Marketing · 10 Instruments · All Frameworks • lam.was.here</div>
